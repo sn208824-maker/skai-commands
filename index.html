@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SKAi — 250 команд ИИ в 1 клик</title>
+<meta name="description" content="250 готовых команд ИИ для учителей, родителей, бизнеса, Instagram и YouTube: выберите команду, впишите тему и получите результат в 1 клик — скопируйте, откройте в ChatGPT или выполните прямо здесь через свой бесплатный Gemini.">
+<meta name="theme-color" content="#3a1d6e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SKAi Команды">
+<meta property="og:title" content="SKAi — 250 команд ИИ в 1 клик">
+<meta property="og:description" content="250 готовых команд ИИ для учителей, родителей, бизнеса, Instagram и YouTube. Без длинных промптов — всё в 1 клик.">
+<meta property="og:image" content="https://sn208824-maker.github.io/skai-commands/assets/img/hero-commands.webp">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<noscript>Для работы приложения включите JavaScript в браузере.</noscript>
+
+<header class="top wrap">
+  <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="SKAi"><span>SKAi Команды<small>250 команд ИИ в 1 клик</small></span></a>
+  <button class="keybtn" id="keyBtn" type="button">🔑 Подключить Gemini</button>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <div class="eyebrow">✨ Без длинных промптов</div>
+      <h1>SKAi — <em>250 команд ИИ</em> в 1 клик</h1>
+      <p>Выберите готовую команду, впишите свою тему — и получите сильный запрос для ИИ. Скопируйте его, откройте сразу в ChatGPT или выполните прямо здесь через свой бесплатный Gemini.</p>
+      <div class="badges">
+        <span class="badge">👩‍🏫 Учителям · 50</span>
+        <span class="badge">🏡 Родителям · 50</span>
+        <span class="badge">💼 Бизнесу · 50</span>
+        <span class="badge">📸 Instagram · 50</span>
+        <span class="badge">▶️ YouTube · 50</span>
+      </div>
+      <div class="privacy hero-privacy">🔒 <span>Ваш ключ Gemini хранится только в памяти вашего браузера. Запросы уходят напрямую с вашего устройства в Google Gemini.</span></div>
+    </div>
+    <div class="hero-img"><img src="assets/img/hero-commands.webp" alt="3D-робот SKAi и панель с командами /KSP, /REELS, /SWOT, /QUIZ, /SHORTS" width="1280" height="720"></div>
+  </section>
+
+  <section class="wrap howto" aria-label="Как пользоваться">
+    <div class="step"><b>1</b><span>Выберите команду из нужного раздела</span></div>
+    <div class="step"><b>2</b><span>Впишите тему, класс, нишу или задачу</span></div>
+    <div class="step"><b>3</b><span>Нажмите одну кнопку — и получите результат</span></div>
+  </section>
+
+  <section class="wrap controls" id="catalog">
+    <label class="search">
+      <span class="search-ico" aria-hidden="true">🔎</span>
+      <input type="search" id="search" placeholder="Поиск по всем 250 командам: например, КСП, Reels, воронка…" autocomplete="off" aria-label="Поиск по командам">
+      <button type="button" class="search-clear" id="searchClear" aria-label="Очистить поиск" hidden>✕</button>
+    </label>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Разделы команд"></div>
+    <div class="status" id="status" aria-live="polite"></div>
+  </section>
+
+  <section class="wrap">
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="empty-ico">🔍</div>
+      <p id="emptyText">Ничего не найдено. Попробуйте другое слово.</p>
+      <button class="btn btn-soft" type="button" id="emptyReset">Показать все команды</button>
+    </div>
+  </section>
+
+  <section class="wrap guides" id="guides" hidden>
+    <h2 class="section-title">📚 PDF-гайды с командами<small>Скачайте подборку из 50 команд и делитесь ею</small></h2>
+    <div class="guide-grid" id="guideGrid"></div>
+  </section>
+
+  <section class="wrap">
+    <section class="contacts" id="contacts">
+      <h2>Для приобретения или создания подобных приложений и игр обращайтесь</h2>
+      <div class="cqr">
+        <div class="cq"><img src="assets/img/qr-instagram.png" alt="QR-код Instagram @skaibynadezhda" width="150" height="150" loading="lazy"><a class="btn btn-pink" href="https://www.instagram.com/skaibynadezhda/" target="_blank" rel="noopener">Instagram @skaibynadezhda</a></div>
+        <div class="cq"><img src="assets/img/qr-whatsapp.png" alt="QR-код WhatsApp +7 776 022 12 92" width="150" height="150" loading="lazy"><a class="btn btn-teal" href="https://wa.me/77760221292" target="_blank" rel="noopener">WhatsApp +7 776 022 12 92</a></div>
+      </div>
+    </section>
+    <div class="foot">SKAi · 250 команд ИИ в 1 клик · <button type="button" class="footlink" id="installBtn" hidden>📲 Установить приложение</button></div>
+  </section>
+</main>
+
+<!-- Панель запуска команды -->
+<div class="modal" id="launch" role="dialog" aria-modal="true" aria-labelledby="launchTitle">
+  <div class="sheet launch-sheet">
+    <button class="x" type="button" id="launchClose" aria-label="Закрыть">✕</button>
+    <div class="launch-head">
+      <span class="cmd-code big" id="launchCode">/KSP</span>
+      <div>
+        <div class="launch-cat" id="launchCat"></div>
+        <h2 id="launchTitle">Команда</h2>
+        <p class="launch-desc" id="launchDesc"></p>
+      </div>
+      <button type="button" class="fav fav-launch" id="launchFav" aria-label="В избранное">☆</button>
+    </div>
+
+    <label class="field" for="topic"><span id="topicLabel">Ваша тема</span>
+      <textarea id="topic" rows="2" placeholder="Введите вашу тему, класс, нишу или задачу…"></textarea>
+    </label>
+    <p class="hint">Можно оставить поле пустым — тогда ИИ сам задаст уточняющие вопросы.</p>
+
+    <details class="preview" open>
+      <summary>👀 Готовый запрос для ИИ</summary>
+      <pre id="previewText"></pre>
+    </details>
+
+    <div class="actions">
+      <button class="btn btn-gold" type="button" id="copyBtn">📋 Скопировать в 1 клик</button>
+      <a class="btn btn-dark" id="gptBtn" href="https://chatgpt.com/" target="_blank" rel="noopener">💬 Открыть сразу в ChatGPT</a>
+      <button class="btn btn-primary" type="button" id="geminiBtn">✨ Выполнить прямо здесь (Gemini)</button>
+    </div>
+
+    <div class="result" id="result" hidden>
+      <div class="result-head"><b>✨ Ответ Gemini</b><button class="btn btn-soft btn-sm" type="button" id="copyAnswer">📋 Скопировать ответ</button></div>
+      <div class="md" id="resultBody"></div>
+    </div>
+    <div class="msg" id="launchMsg"></div>
+  </div>
+</div>
+
+<!-- Подключение Gemini -->
+<div class="modal" id="keyModal" role="dialog" aria-modal="true" aria-labelledby="keyTitle">
+  <div class="sheet">
+    <button class="x" type="button" id="keyClose" aria-label="Закрыть">✕</button>
+    <h2 id="keyTitle">Подключите свой бесплатный Gemini за 30 секунд</h2>
+    <p class="note">Чтобы выполнять команды прямо здесь, используется ваш собственный бесплатный ключ Google Gemini. Без ключа можно копировать готовый запрос или открывать его в ChatGPT.</p>
+    <ol class="ksteps">
+      <li><b class="n">1</b><div><b>Откройте Google AI Studio</b><p>Войдите в свой аккаунт Google и нажмите «Create API key».</p><a class="btn btn-soft" style="margin-top:8px" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Открыть aistudio.google.com/apikey ↗</a></div></li>
+      <li><b class="n">2</b><div><b>Скопируйте ключ</b><p>Ключ выглядит как длинная строка букв и цифр. Скопируйте его целиком.</p></div></li>
+      <li><b class="n">3</b><div><b>Вставьте ключ сюда и нажмите «Проверить и сохранить»</b><p>Ключ сохранится только на этом устройстве.</p></div></li>
+    </ol>
+    <label class="field">Ваш ключ Gemini<div class="keyrow"><input type="password" id="keyInput" autocomplete="off" spellcheck="false" placeholder="Вставьте ключ"><button class="btn btn-soft" type="button" id="keyShow" aria-label="Показать ключ">👁</button></div></label>
+    <div class="row"><button class="btn btn-primary" type="button" id="keyCheck">Проверить и сохранить</button><button class="btn btn-soft" type="button" id="keyDelete">Удалить ключ</button></div>
+    <div class="msg" id="keyMsg"></div>
+    <div class="privacy">🔒 <span>Ключ хранится только в памяти этого браузера и никуда больше не передаётся. Запрос уходит напрямую с вашего устройства в Google Gemini.</span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/commands-1.js"></script>
+<script src="assets/commands-2.js"></script>
+<script src="assets/commands-3.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

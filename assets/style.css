@@ -212,3 +212,5 @@ body.lock{overflow:hidden}
   .launch-head > div{grid-column:1 / -1; grid-row:2; margin-top:8px}
   .fav-launch{grid-column:2; grid-row:1; justify-self:end; margin-left:0}
 }
+
+@media (min-width:900px){ .tabs{flex-wrap:wrap; overflow-x:visible} }

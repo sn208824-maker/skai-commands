@@ -1,5 +1,5 @@
 /* SKAi — 250 команд ИИ: офлайн-кэш оболочки приложения */
-var CACHE = 'skai-commands-v1';
+var CACHE = 'skai-commands-v2';
 var ASSETS = [
   './', './index.html', './manifest.json',
   './assets/style.css', './assets/app.js', './assets/commands-1.js', './assets/commands-2.js', './assets/commands-3.js',
